@@ -1,13 +1,13 @@
 {
   "hromada_id": "starokostiantyniv",
-  "set1_records": 860,
-  "set1_unique_pairs": 750,
+  "set1_records": 868,
+  "set1_unique_pairs": 755,
   "set2_osm_streets": 332,
   "summary": {
-    "exact_matches": 630,
+    "exact_matches": 634,
     "fuzzy_matches_75_plus": 9,
     "non_residential": 6,
-    "unmatched": 105
+    "unmatched": 106
   },
   "fuzzy_matches": [
     {
@@ -438,6 +438,12 @@
       "raw": "вул. Франка",
       "best_osm": "вулиця Івана Мазепи",
       "score": 33.3
+    },
+    {
+      "settlement": "Половинники",
+      "raw": "вул. автодорога Полонне-Старокостянтинів 110км+322м",
+      "best_osm": "Центральна вулиця",
+      "score": 21.4
     },
     {
       "settlement": "Попівці",
