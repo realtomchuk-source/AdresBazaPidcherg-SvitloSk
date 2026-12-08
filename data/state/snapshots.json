@@ -19,5 +19,12 @@
     "last_modified": "Thu, 03 Dec 2026 14:23:34 GMT",
     "file": "data/raw_oblenergo/starokostiantyniv_20261204_053438.xlsx",
     "rows_hromada": 868
+  },
+  {
+    "sha256": "a9a957f398d49e78a0c0089967676533bd839daea1432ba8c7fc3ea1cd46b83a",
+    "downloaded_at": "2026-12-08T05:34:28.569686+00:00",
+    "last_modified": "Mon, 07 Dec 2026 11:28:00 GMT",
+    "file": "data/raw_oblenergo/starokostiantyniv_20261208_053428.xlsx",
+    "rows_hromada": 868
   }
 ]
