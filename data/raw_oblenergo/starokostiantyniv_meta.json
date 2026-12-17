@@ -1,11 +1,11 @@
 {
   "hromada_id": "starokostiantyniv",
   "rem_name": "Старокостянтинівський РЕМ",
-  "source_url": "https://hoe.com.ua/Content/Uploads/GPV6/xls/Черги_на_відключення_Старокостянтинівський_РЕМ_07122026.xlsx",
+  "source_url": "https://hoe.com.ua/Content/Uploads/GPV6/xls/Черги_на_відключення_Старокостянтинівський_РЕМ_15122026.xlsx",
   "link_text": "Черги ГПВ Старокостянтинівського РЕМ",
-  "downloaded_at_utc": "2026-12-08T05:34:28.569686+00:00",
-  "last_modified": "Mon, 07 Dec 2026 11:28:00 GMT",
-  "sha256": "a9a957f398d49e78a0c0089967676533bd839daea1432ba8c7fc3ea1cd46b83a",
-  "file_path": "data/raw_oblenergo/starokostiantyniv_20261208_053428.xlsx",
-  "size_bytes": 186293
+  "downloaded_at_utc": "2026-12-17T05:34:39.245611+00:00",
+  "last_modified": "Wed, 16 Dec 2026 09:13:37 GMT",
+  "sha256": "337eb45af77baaa23b34480c7babe3fe144be3333101fb3c858af9663d9847ef",
+  "file_path": "data/raw_oblenergo/starokostiantyniv_20261217_053439.xlsx",
+  "size_bytes": 188624
 }
