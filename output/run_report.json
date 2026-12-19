@@ -1,12 +1,12 @@
 {
-  "run_id": "20261217-0534",
-  "started_at": "2026-12-17T05:34:37.152356Z",
-  "finished_at": "2026-12-17T05:34:46.979111Z",
+  "run_id": "20261219-0534",
+  "started_at": "2026-12-19T05:34:24.625265Z",
+  "finished_at": "2026-12-19T05:34:33.265861Z",
   "status": "ok",
   "source": {
-    "url": "https://hoe.com.ua/Content/Uploads/GPV6/xls/Черги_на_відключення_Старокостянтинівський_РЕМ_15122026.xlsx",
-    "sha256": "337eb45af77baaa23b34480c7babe3fe144be3333101fb3c858af9663d9847ef",
-    "last_modified": "Wed, 16 Dec 2026 09:13:37 GMT",
+    "url": "https://hoe.com.ua/Content/Uploads/GPV6/xls/Черги_на_відключення_Старокостянтинівський_РЕМ_18122026.xlsx",
+    "sha256": "f7a098873b9b5cb97d66c406eb4a82c1e8a5bc482cc104e947a7dbc20c9353fc",
+    "last_modified": "Fri, 18 Dec 2026 11:49:52 GMT",
     "changed": true
   },
   "steps": {
@@ -17,22 +17,22 @@
     "build": "ok"
   },
   "counts": {
-    "records": 867,
+    "records": 871,
     "settlements": "67/67",
-    "addresses": 15066,
-    "excluded": 83,
+    "addresses": 15035,
+    "excluded": 85,
     "review": 123
   },
   "changes": {
-    "added": 26,
-    "subqueue_changed": 3,
-    "gone": 1,
+    "added": 109,
+    "subqueue_changed": 49,
+    "gone": 177,
     "mass_change": []
   },
   "guards": [
     {
       "name": "file_signature",
-      "value": "size=188624, zip=True",
+      "value": "size=189099, zip=True",
       "limit": ">=50000 & PK",
       "ok": true
     },
@@ -50,13 +50,13 @@
     },
     {
       "name": "min_records_ratio_vs_prev",
-      "value": 0.9988,
+      "value": 1.0046,
       "limit": 0.7,
       "ok": true
     },
     {
       "name": "max_changed_ratio",
-      "value": 0.0002,
+      "value": 0.0036,
       "limit": 0.3,
       "ok": true
     },

@@ -1,10 +1,10 @@
 {
   "hromada_id": "starokostiantyniv",
-  "set1_records": 867,
-  "set1_unique_pairs": 754,
+  "set1_records": 871,
+  "set1_unique_pairs": 755,
   "set2_osm_streets": 332,
   "summary": {
-    "exact_matches": 634,
+    "exact_matches": 635,
     "fuzzy_matches_75_plus": 9,
     "non_residential": 6,
     "unmatched": 105
